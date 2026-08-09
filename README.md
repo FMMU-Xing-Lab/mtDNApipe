@@ -120,3 +120,7 @@ Open an [Issue](https://github.com/FMMU-Xing-Lab/mtDNApipe/issues) to report a b
 
 ## 7.License
 This project is licensed under the [MIT License](https://github.com/FMMU-Xing-Lab/mtDNApipe/blob/main/LICENSE).
+
+
+## 8.Cite
+Guo, W., Li, S., Sun, T., Lei, Z., Zhou, K., Zhang, L., Guo, X., Zhou, F., Liu, Y., & Xing, J. (2026). mtDNApipe: A Pioneering Pipeline for High-Sensitivity Detection of Low-Frequency Mitochondrial DNA Mutations. Analytical chemistry.
